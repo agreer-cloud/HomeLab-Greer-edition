@@ -1,4 +1,4 @@
-# HomeLab-Greer-edition
+# Home Lab Greer Edition
 ![Software License](https://img.shields.io/badge/Software-GNU%20GPL%20v3-blue)
 ![Hardware License](https://img.shields.io/badge/Hardware-CERN--OHL--S%20v2-green)
 
