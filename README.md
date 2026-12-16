@@ -34,6 +34,21 @@ This project is the are building plans to make our family a home server for gami
 - [Crafty Control](https://docs.craftycontrol.com/pages/getting-started/compatibility/) & [Play it](https://playit.gg/)- for Minecraft server
 
 ---
+## Steps
+
+1. Install Linux Server to PC
+2. Setup NAS 
+3. Install Docker
+4. Set up your dashboard
+5. Add network-wide ad blocking
+6. Roll Out Apps
+7. Remote Access & Reverse Proxy
+   - Nginx Proxy Manager
+   - Cloudflare Tunnel
+8. Print Server Rack
+9. (idle) Add power protection
+
+---
 ## 👥 Team/Author
 
 **Alycia Greer and Anthony Greer**
