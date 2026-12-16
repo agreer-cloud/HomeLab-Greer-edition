@@ -9,6 +9,7 @@ This project is the are building plans to make our family a home server for gami
 - Gateway? - PC
 - Router
 - NAS (Network-Attached Storage)
+- - 64 TB storage
 - Network Switch or ZimaBoard 2
 - Switched PDU (power distribution uniy)
 - Battery Backup
@@ -34,19 +35,19 @@ This project is the are building plans to make our family a home server for gami
 - [Crafty Control](https://docs.craftycontrol.com/pages/getting-started/compatibility/) & [Play it](https://playit.gg/)- for Minecraft server
 
 ---
-## Steps
+## 📋 Steps
 
 1. Install Linux Server to PC
-2. Setup NAS 
-3. Install Docker
-4. Set up your dashboard
-5. Add network-wide ad blocking
-6. Roll Out Apps
-7. Remote Access & Reverse Proxy
+2. Setup NAS
+3. Add power protection
+4. Install Docker
+5. Set up your dashboard
+6. Add network-wide ad blocking
+7. Roll Out Apps
+8. Remote Access & Reverse Proxy
    - Nginx Proxy Manager
    - Cloudflare Tunnel
-8. Print Server Rack
-9. (idle) Add power protection
+9. Print Server Rack
 
 ---
 ## 👥 Team/Author
@@ -57,6 +58,7 @@ This project is the are building plans to make our family a home server for gami
 ## 🛠️ Tools Used
 ### 💻 Software
 - GitHub Desktop
+- Claude Ai
 - OnShape (frame design)
 
 ### 🧰 Hardware
