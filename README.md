@@ -57,7 +57,6 @@ This project is the are building plans to make our family a home server for gami
 - [How To Make a Home Lab Playlist](https://www.youtube.com/playlist?list=PLpAbApdrZShNDMJvetpnVzh6hKANUeUdp)
 - [Server Rack](https://makerworld.com/en/models/1464819-lab-rax-10-server-rack-bolted-version-5u#profileId-1527877)
 - [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
-- []()
 
 ---
 ## ⚖️ License
