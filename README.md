@@ -7,6 +7,7 @@ This project is the are building plans to make our family a home server for gami
 ---
 ## ⚙️ Hardware/Parts
 - Gateway? - PC
+- Router
 - NAS (Network-Attached Storage)
 - Network Switch
 - Switched PDU (power distribution uniy)
@@ -18,10 +19,14 @@ This project is the are building plans to make our family a home server for gami
 ## 🖥️ Software/Applcation
 - [Linux](https://ubuntu.com/download/server) - for Computer software to be server
 - [Docker](https://docs.docker.com/desktop/) - for application packing
+- [HomePage](https://gethomepage.dev/) - for a dashboard
 - [Jellyfin](https://jellyfin.org/) - for Streaming Moives
+- [Seer](https://seerr.dev/) - for Jellyfin
 - [Cloudflare Tunnel](https://developers.cloudflare.com/tunnel/downloads/) - Remote ascess
 - [Proton VPN](https://protonvpn.com/free-vpn/linux) - VPN
 - [Pi-hole](https://pi-hole.net/) - VPN
+- [Nginx Proxy Manager](https://nginxproxymanager.com/) - for a reverse proxy
+- [qBittorrent](https://www.qbittorrent.org/) - for torrent
 - [Immich](https://immich.app/) - Cloud storage for Photos
 - [Next Cloud](https://nextcloud.com/files/) - Cloud storage for Files
 - [Audiobook Shelf](https://audiobookshelf.org/docs/category/installation) - for Audiobook
@@ -51,6 +56,8 @@ This project is the are building plans to make our family a home server for gami
 - [How to get started](https://www.joekarlsson.com/blog/how-to-get-started-building-a-homelab-server/)
 - [How To Make a Home Lab Playlist](https://www.youtube.com/playlist?list=PLpAbApdrZShNDMJvetpnVzh6hKANUeUdp)
 - [Server Rack](https://makerworld.com/en/models/1464819-lab-rax-10-server-rack-bolted-version-5u#profileId-1527877)
+- [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
+- []()
 
 ---
 ## ⚖️ License
