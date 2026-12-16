@@ -75,6 +75,7 @@ This project is the are building plans to make our family a home server for gami
 - [Server Rack](https://makerworld.com/en/models/1464819-lab-rax-10-server-rack-bolted-version-5u#profileId-1527877)
 - [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
 - [Home Labbing for Beginners - Where to start...](https://www.youtube.com/watch?v=0TctEEh7Xuw)
+- [Run Claude Code 24/7 on Your Own Server (Complete Setup)](https://www.youtube.com/watch?v=B0_ZhxbkEoY)
 
 ---
 ## ⚖️ License
