@@ -9,7 +9,7 @@ This project is the are building plans to make our family a home server for gami
 - Gateway? - PC
 - Router
 - NAS (Network-Attached Storage)
-- Network Switch
+- Network Switch or ZimaBoard 2
 - Switched PDU (power distribution uniy)
 - Battery Backup
 - 3D printed case
