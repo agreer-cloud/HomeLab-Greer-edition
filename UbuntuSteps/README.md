@@ -29,14 +29,30 @@ which wasn't finds docker so we continue with the following commands
 8. Next is making a Homepage
    
 - Creating directory *mkdir -p ~/homelab/homepage/config* and to enter it *cd ~/homelab/homepage*
+- Create a yml file *nano [docker-compose.yml](./docker-compose.yml)* then load it *docker compose up -d*
+- Now have a website that can be asscess any where *http://ip:3000*
+
+9. Securing the server [Nginx Proxy Manager](https://nginxproxymanager.com/)
+
+- reverse poxy *docker network create proxy_net*
+- Creating directory *mkdir -p ~/homelab/nginx-proxy-manager* and enter it *cd ~/homelab/nginx-proxy-manager*
+- Create a yml file *nano [reverse-docker-compose.yml](./reverse-docker-compose.yml)* then load it *docker compose up -d*
+- Then update the [docker-compose.yml](./update1docker-compose.yml)
+- Next load it by *docker compose down && docker compose up -d --force-recreate*
 - 
 
-9. 
-   
+10. Adding [Pi-hole](https://pi-hole.net/)
+    
+- 
 
-## Links:
+11. Adding [Crafty Control](https://docs.craftycontrol.com/pages/getting-started/compatibility/) & [Play it](https://playit.gg/)
+   
+-
+
+## Helpful Links:
 
 - [Rufus - Window only bootable app](https://rufus.ie/en/)
 - [Ubuntu download iso](https://ubuntu.com/download/server#how-to-install-tab-lts)
 - [Installation Instruction](https://ubuntu.com/server/docs/tutorial/basic-installation/)
 - [Installation Docker to server](https://docs.docker.com/engine/install/ubuntu/)
+- [Nginx Proxy Manager](https://nginxproxymanager.com/)
