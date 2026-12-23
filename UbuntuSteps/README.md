@@ -43,15 +43,18 @@ which wasn't finds docker so we continue with the following commands
     - Then update the [docker-compose.yml](./update1docker-compose.yml)
     - Next load it by *docker compose down && docker compose up -d --force-recreate*
     - Now have a website that can be asscess any where *http://ip:81*
-    - 
+    - Making a new Proxy Hosts 
 
 11. Adding [Pi-hole](https://pi-hole.net/)
     
+    - *sudo sed -r -i.orig 's/#?DNSStubListener=yes/DNSStubListener=no/g' /etc/systemd/resolved.conf*
+    - *sudo sh -c 'rm /etc/resolv.conf && ln -s /run/systemd/resolve/resolv.conf /etc/resolv.conf'*
+    - *sudo systemctl restart systemd-resolved*
+    - Creating directory *mkdir -p ~/homelab/pihole* and enter it *cd ~/homelab/pihole*
+    - Create a yml file *nano [docker-compose.yml](./piHole-docker-compose.yml)* then load it *docker compose up -d*
     - 
 
-12. Adding [Crafty Control](https://docs.craftycontrol.com/pages/getting-started/compatibility/) & [Play it](https://playit.gg/)
-   
-    -
+12. Adding all the apps we want (we made folder for each app we added) 
 
 ## Helpful Links:
 
