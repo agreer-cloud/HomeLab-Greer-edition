@@ -6,13 +6,13 @@ This project is the are building plans to make our family a home server for gami
 
 ---
 ## ⚙️ Hardware/Parts
-- Gateway? - PC
+- Old Gaming PC ✅
 - Router
 - NAS (Network-Attached Storage)
-- - 64 TB storage
+- - 64 TB storage (500 Gb✅)
 - Network Switch or ZimaBoard 2
-- Switched PDU (power distribution uniy)
-- Battery Backup
+- Switched PDU (power distribution unit)
+- Battery Backup ✅
 - 3D printed case
 
 
