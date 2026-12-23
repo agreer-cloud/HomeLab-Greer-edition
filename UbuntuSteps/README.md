@@ -51,10 +51,12 @@ which wasn't finds docker so we continue with the following commands
 
 12. Adding [Pi-hole](https://pi-hole.net/)
     
+- Free up Port 53 on the server using the following three commands
     - *sudo sed -r -i.orig 's/#?DNSStubListener=yes/DNSStubListener=no/g' /etc/systemd/resolved.conf*
     - *sudo sh -c 'rm /etc/resolv.conf && ln -s /run/systemd/resolve/resolv.conf /etc/resolv.conf'*
     - *sudo systemctl restart systemd-resolved*
-    - Creating directory *mkdir -p ~/homelab/pihole* and enter it *cd ~/homelab/pihole*
+  
+- Creating directory *mkdir -p ~/homelab/pihole* and enter it *cd ~/homelab/pihole*
     - Create a yml file *nano [docker-compose.yml](./piHole-docker-compose.yml)* then load it *docker compose up -d*
     - 
 
