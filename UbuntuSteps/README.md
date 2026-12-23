@@ -43,9 +43,13 @@ which wasn't finds docker so we continue with the following commands
     - Then update the [docker-compose.yml](./update1docker-compose.yml)
     - Next load it by *docker compose down && docker compose up -d --force-recreate*
     - Now have a website that can be asscess any where *http://ip:81*
-    - Making a new Proxy Hosts 
+    - Making a new Proxy Hosts, which we configure to the photo below
+    - Then to find the proxy we need to add *10.x.x.xx   greerfam.local* to C:\Windows\System32\drivers\etc\hosts using the notepad (Run as administrator)
+    - Finally we can load the website http://greerfam.local/ instead of using the ip of the server
+      
+    <img src="../Docs/Images/Proxy_setup.png" width="300">
 
-11. Adding [Pi-hole](https://pi-hole.net/)
+12. Adding [Pi-hole](https://pi-hole.net/)
     
     - *sudo sed -r -i.orig 's/#?DNSStubListener=yes/DNSStubListener=no/g' /etc/systemd/resolved.conf*
     - *sudo sh -c 'rm /etc/resolv.conf && ln -s /run/systemd/resolve/resolv.conf /etc/resolv.conf'*
@@ -54,7 +58,7 @@ which wasn't finds docker so we continue with the following commands
     - Create a yml file *nano [docker-compose.yml](./piHole-docker-compose.yml)* then load it *docker compose up -d*
     - 
 
-12. Adding all the apps we want (we made folder for each app we added) 
+13. Then we started adding all the apps we want (we made folder for each app we added) 
 
 ## Helpful Links:
 
