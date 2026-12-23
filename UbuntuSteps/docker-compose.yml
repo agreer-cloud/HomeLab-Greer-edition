@@ -8,5 +8,5 @@ services:
       - ./config:/app/config
       - /var/run/docker.sock:/var/run/docker.sock:ro
     environment:
-      HOMEPAGE_ALLOWED_HOSTS: "*" # Optional: replace * with your server IP and port (e.g., 192.168.1.50:3000) for better security
+      HOMEPAGE_ALLOWED_HOSTS: "10.x.x.xx:3000" 
     restart: unless-stopped
