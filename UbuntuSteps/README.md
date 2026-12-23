@@ -58,7 +58,10 @@ which wasn't finds docker so we continue with the following commands
   
 - Creating directory *mkdir -p ~/homelab/pihole* and enter it *cd ~/homelab/pihole*
     - Create a yml file *nano [docker-compose.yml](./piHole-docker-compose.yml)* then load it *docker compose up -d*
-    - 
+- Then to open the Pi-hole dashboard we type in http://10.x.x.xx:8080/admin
+   - Under Local DNS Records we added a new domain: Domain: greerfam.local and IP Address: 10.x.x.xx
+   - Single-Device Test: Open Settings -> Network & internet -> Wi-Fi (or Ethernet) -> Hardware properties -> Edit next to DNS server assignment -> switch to Manual, turn on IPv4, and enter 10.x.x.xx as the Preferred DNS.
+   - Go back to Proxy Manager dashboard *http://ip:81* and change the proxy hosts Forward Hostname / IP to homepage instead of IP Address
 
 13. Then we started adding all the apps we want (we made folder for each app we added) 
 
