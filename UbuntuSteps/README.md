@@ -39,7 +39,7 @@ which wasn't finds docker so we continue with the following commands
 
     - reverse poxy *docker network create proxy_net*
     - Creating directory *mkdir -p ~/homelab/nginx-proxy-manager* and enter it *cd ~/homelab/nginx-proxy-manager*
-    - Create a yml file *nano [reverse-docker-compose.yml](./reverse-docker-compose.yml)* then load it *docker compose up -d*
+    - Create a yml file *nano [docker-compose.yml](./reverse-docker-compose.yml)* then load it *docker compose up -d*
     - Then update the [docker-compose.yml](./update1docker-compose.yml)
     - Next load it by *docker compose down && docker compose up -d --force-recreate*
     - 
