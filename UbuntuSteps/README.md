@@ -42,6 +42,7 @@ which wasn't finds docker so we continue with the following commands
     - Create a yml file *nano [docker-compose.yml](./reverse-docker-compose.yml)* then load it *docker compose up -d*
     - Then update the [docker-compose.yml](./update1docker-compose.yml)
     - Next load it by *docker compose down && docker compose up -d --force-recreate*
+    - Now have a website that can be asscess any where *http://ip:81*
     - 
 
 11. Adding [Pi-hole](https://pi-hole.net/)
