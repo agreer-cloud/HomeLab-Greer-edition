@@ -1,0 +1,9 @@
+Adding a 1TB drive to server
+
+Steps:
+
+1. Plug in the drive to the server and restart it.
+2. Look up the drive is plug in and is being readed by the server :  lsblk -o NAME,SIZE,FSTYPE,UUID,MOUNTPOINT
+3. Wipe the drive of anything in there : sudo wipefs -a /dev/sdb
+4. formating : sudo parted -s /dev/sdb mklabel gpt mkpart primary ext4 0% 100%
+5. formating : sudo partprobe /dev/sdb
