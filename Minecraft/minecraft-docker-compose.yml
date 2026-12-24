@@ -9,7 +9,7 @@ services:
       - "8443:8443" # Crafty Web UI (HTTPS)
       - "8123:8123" # Dynmap
       - "19132:19132/udp" # Minecraft Bedrock
-      - "25500-25600:25500-25600" # Minecraft Java Server Port Range
+      - "25566-25600:25566-25600" # Minecraft Java Server Port Range
     volumes:
       - ./docker/backups:/crafty/backups
       - ./docker/logs:/crafty/logs
