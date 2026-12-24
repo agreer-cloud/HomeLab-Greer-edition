@@ -63,7 +63,12 @@ which wasn't finds docker so we continue with the following commands
    - Single-Device Test: Open Settings -> Network & internet -> Wi-Fi (or Ethernet) -> Hardware properties -> Edit next to DNS server assignment -> switch to Manual, turn on IPv4, and enter 10.x.x.xx as the Preferred DNS.
    - Go back to Proxy Manager dashboard *http://ip:81* and change the proxy hosts Forward Hostname / IP to homepage instead of IP Address
 
-13. Then we started adding all the apps we want (we made folder for each app we added) 
+13. Then we started adding all the apps we want (we made folder for each app we added)
+
+    - Creating directory *mkdir -p ~/homelab/app-namer* and enter it *cd ~/homelab/app-name*
+    - Create a yml file *nano docker-compose.yml* then load it *docker compose up -d*
+    - Added to pi-hole *<app-name>.greerfam.local* in the DNS Records
+    - Then edit the dashboard *~/homelab/homepage/config/services.yaml* then add *http://<app-name>.greerfam.local*
 
 ## Helpful Links:
 
