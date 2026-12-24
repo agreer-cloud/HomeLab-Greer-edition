@@ -9,7 +9,7 @@ This project is the are building plans to make our family a home server for gami
 - Old Gaming PC ✅
 - Router
 - NAS (Network-Attached Storage)
-- - 64 TB storage (500 Gb✅)
+- - 64 TB storage (1.5 Tb✅)
 - Network Switch or ZimaBoard 2
 - Switched PDU (power distribution unit)
 - Battery Backup ✅
