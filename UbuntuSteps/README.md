@@ -34,6 +34,7 @@ which wasn't finds docker so we continue with the following commands
    - Creating directory *mkdir -p ~/homelab/homepage/config* and to enter it *cd ~/homelab/homepage*
    - Create a yml file *nano [docker-compose.yml](./docker-compose.yml)* then load it *docker compose up -d*
    - Now have a website that can be asscess any where *http://ip:3000*
+   - To edit the Homepage from default go to *./homelab/homepage/config*
 
 10. Securing the server [Nginx Proxy Manager](https://nginxproxymanager.com/)
 
