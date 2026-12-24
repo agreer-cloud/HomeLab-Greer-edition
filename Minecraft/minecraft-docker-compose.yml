@@ -1,0 +1,24 @@
+services:
+  crafty:
+    container_name: crafty_container
+    image: registry.gitlab.com/crafty-controller/crafty-4:latest
+    restart: unless-stopped
+    environment:
+      - TZ=America/Chicago
+    ports:
+      - "8443:8443" # Crafty Web UI (HTTPS)
+      - "8123:8123" # Dynmap
+      - "19132:19132/udp" # Minecraft Bedrock
+      - "25500-25600:25500-25600" # Minecraft Java Server Port Range
+    volumes:
+      - ./docker/backups:/crafty/backups
+      - ./docker/logs:/crafty/logs
+      - ./docker/servers:/crafty/servers
+      - ./docker/config:/crafty/app/config
+      - ./docker/import:/crafty/import
+    networks:
+      - proxy_net
+
+networks:
+  proxy_net:
+    external: true
