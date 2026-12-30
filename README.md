@@ -76,6 +76,7 @@ This project is the are building plans to make our family a home server for gami
 - [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
 - [Home Labbing for Beginners - Where to start...](https://www.youtube.com/watch?v=0TctEEh7Xuw)
 - [Run Claude Code 24/7 on Your Own Server (Complete Setup)](https://www.youtube.com/watch?v=B0_ZhxbkEoY)
+- [HomeLab Simulator](https://www.learnhomelabbing.com/)
 
 ---
 ## ⚖️ License
