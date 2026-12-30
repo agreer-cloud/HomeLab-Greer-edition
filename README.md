@@ -2,7 +2,7 @@
 ![Software License](https://img.shields.io/badge/Software-GNU%20GPL%20v3-blue)
 ![Hardware License](https://img.shields.io/badge/Hardware-CERN--OHL--S%20v2-green)
 
-This project is the are building plans to make our family a home server for gaming and cloud storage.
+This project is the building plans to make our family a home server for gaming and cloud storage.
 
 ---
 ## ⚙️ Hardware/Parts
@@ -17,15 +17,15 @@ This project is the are building plans to make our family a home server for gami
 
 
 ---
-## 🖥️ Software/Applcation
-- [Linux](https://ubuntu.com/download/server) - for Computer software to be server
+## 🖥️ Software/Application
+- [Linux](https://ubuntu.com/download/server) - for Computer software to be a server
 - [Docker](https://docs.docker.com/desktop/) - for application packing
-- [HomePage](https://gethomepage.dev/) - for a dashboard
-- [Jellyfin](https://jellyfin.org/) - for Streaming Moives
+- [HomePage](https://gethomepage.dev/) - for a Dashboard
+- [Jellyfin](https://jellyfin.org/) - for Streaming Movies
 - [Seer](https://seerr.dev/) - for Jellyfin
-- [Cloudflare Tunnel](https://developers.cloudflare.com/tunnel/downloads/) - Remote ascess
-- [Proton VPN](https://protonvpn.com/free-vpn/linux) - VPN
-- [Pi-hole](https://pi-hole.net/) - VPN
+- [Tailscale](https://tailscale.com/download/linux) - Remote access
+- [Gluetun](https://github.com/passteque/gluetun) - VPN
+- [Pi-hole](https://pi-hole.net/) - DNS AD blocker
 - [Nginx Proxy Manager](https://nginxproxymanager.com/) - for a reverse proxy
 - [qBittorrent](https://www.qbittorrent.org/) - for torrent
 - [Immich](https://immich.app/) - Cloud storage for Photos
